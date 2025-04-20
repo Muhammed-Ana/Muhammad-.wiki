@@ -1,1 +1,1 @@
-https://github.com/Muhammed-Ana/Muhammad-/blob/3e7979098307b8ea9539f892a72cd155c7e69017/index10.html
+[...ن..](https://github.com/Muhammed-Ana/Muhammad-.wiki.git)https://github.com/Muhammed-Ana/Muhammad-/blob/3e7979098307b8ea9539f892a72cd155c7e69017/index10.html
